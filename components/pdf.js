@@ -97,7 +97,7 @@ export default function PDFComponent(props) {
             <input
               type="text"
               className={styles.qaInput}
-              placeholder="Ask a question about this PDF..."
+              placeholder="Ask about text, tables, or images in this PDF..."
               value={question}
               onChange={(e) => setQuestion(e.target.value)}
               disabled={isLoading}
@@ -112,7 +112,7 @@ export default function PDFComponent(props) {
           </form>
 
           {isLoading && (
-            <div className={styles.loading}>Getting answer from AI...</div>
+            <div className={styles.loading}>Reading the PDF and getting the answer... The first question about a PDF takes longer.</div>
           )}
 
           {answer && !isLoading && (
